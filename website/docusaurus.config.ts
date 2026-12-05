@@ -98,7 +98,7 @@ const config: Config = {
           // Please change this to your repo.
           path: "./docs/",
           // Remove this to remove the "edit this page" links.
-          editUrl: "https://github.com/ever-co/ever-demand-docs",
+          editUrl: "https://github.com/ever-co/demand-docs/blob/develop/website/",
         },
         blog: {
           showReadingTime: true,
