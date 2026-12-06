@@ -13,8 +13,8 @@ This page lists where to ask a question, report a problem or suggest an improvem
 | Ask a question or talk to the community       | [Discord](https://discord.gg/msqRJ4w) or [Gitter](https://gitter.im/ever-co/ever)         |
 | Get one-to-one help from a developer          | [Codementor](https://www.codementor.io/evereq)                                            |
 | Suggest a new feature                         | [Feature requests repository](https://github.com/ever-co/feature-requests/issues)         |
-| Report a mistake or gap in these docs         | [Issues of the docs repository](https://github.com/ever-co/ever-demand-docs/issues)       |
-| Fix a mistake in these docs yourself          | Open a pull request against the `develop` branch of the [docs repository](https://github.com/ever-co/ever-demand-docs) |
+| Report a mistake or gap in these docs         | [Issues of the docs repository](https://github.com/ever-co/demand-docs/issues)       |
+| Fix a mistake in these docs yourself          | Open a pull request against the `develop` branch of the [docs repository](https://github.com/ever-co/demand-docs) |
 | Talk about a business or licensing question   | [ever@ever.co](mailto:ever@ever.co) or the [contact page](https://ever.co/contacts)       |
 | Report a security vulnerability               | [security@ever.co](mailto:security@ever.co) (see below)                                   |
 
@@ -31,7 +31,7 @@ Please do not paste passwords, API keys, tokens or the contents of your `.env` f
 
 ## Report a problem in these docs
 
-If a page is wrong, out of date or missing, open an issue in the [docs repository](https://github.com/ever-co/ever-demand-docs/issues) and name the page. To fix it yourself, follow the steps in the repository README:
+If a page is wrong, out of date or missing, open an issue in the [docs repository](https://github.com/ever-co/demand-docs/issues) and name the page. To fix it yourself, follow the steps in the repository README:
 
 1. Clone the repository and run `yarn install` from the `website` folder.
 2. Run `yarn start` and open <http://localhost:3000> to preview your change.
@@ -46,4 +46,4 @@ Do **not** open a public GitHub issue for a security problem. Send the details b
 - [Introduction](INTRODUCTION.md)
 - [Changelog](CHANGELOG.md)
 - [Contact page on ever.co](https://ever.co/contacts)
-- [Docs repository on GitHub](https://github.com/ever-co/ever-demand-docs)
+- [Docs repository on GitHub](https://github.com/ever-co/demand-docs)
