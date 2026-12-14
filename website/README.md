@@ -4,7 +4,7 @@ This website is built using [Docusaurus 3](https://docusaurus.io/) (pinned to `3
 
 ## Requirements
 
-- **Node.js** `>=20.0` (see `engines` in `package.json`; Docusaurus 3.9 and later need Node 20). The production Docker image is built with Node `26.12.1`, so a recent Node release is the safest choice.
+- **Node.js** `>=26.0` (see `engines` in `package.json`, Yarn refuses an older one). The production Docker image is built with Node `26.15.0`.
 - **Yarn classic (1.x)**. The repository ships a `yarn.lock`; the Docker build uses Yarn `1.22.22`.
 
 ## Installation
