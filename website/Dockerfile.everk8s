@@ -6,7 +6,7 @@
 ########################################
 # Stage 1 — build the static site
 ########################################
-FROM node:26.12.1-alpine AS build
+FROM node:26.15.0-alpine AS build
 
 # Native build deps occasionally needed by Docusaurus/sharp-adjacent transitive packages.
 RUN apk add --no-cache python3 make g++ git
