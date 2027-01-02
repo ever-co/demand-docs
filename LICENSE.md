@@ -41,7 +41,8 @@ Ever Co. LTD sells services for the software:
   which connects your Apps with each other and with other companies, access to
   Ever SI, and customer support. These plans count only the members of Ever
   Platform, people and AI agents.
-- **Self-Hosted, pay once:** lifetime membership of Ever Platform and access to Ever SI for 25 members. Customer support is paid separately.
+- **Self-Hosted, pay once:** lifetime membership of Ever Platform and access to
+  Ever SI for 25 members. Customer support is paid separately.
 - **Cloud**, for the Apps that offer it: we run the App for you. A plan counts
   everyone who works in the App, people and AI agents.
 
