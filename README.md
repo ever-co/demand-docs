@@ -51,7 +51,11 @@ Ever® Demand™ documentation is open source under the [Apache License, Version
 
 You may use, change and distribute it, in open-source and in closed-source products, under the terms of that license.
 
-We support the open-source community. If you're building awesome non-profit/open-source projects, we're happy to help with a free hosting option (subject to [acceptance criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)). Feel free to contact us at <mailto:ever@ever.co> to make a request.
+We support the open-source community. If you're building awesome
+non-profit/open-source projects, we're happy to help with a free hosting option
+(subject to [acceptance
+criteria](https://github.com/ever-co/gauzy/wiki/Free-license-and-hosting-for-Non-profit-and-Open-Source-projects)).
+Feel free to contact us at <mailto:ever@ever.co> to make a request.
 
 [![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fever-co%2Fever-demand-docs.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2Fever-co%2Fever-demand-docs?ref=badge_large)
 
@@ -62,7 +66,7 @@ We support the open-source community. If you're building awesome non-profit/open
 
 The trademark may only be used with the written permission of Ever Co. LTD. and may not be used to promote or otherwise market competitive products or services. All other brand and product names are trademarks, registered trademarks, or service marks of their respective holders.
 
-#### Copyright © 2018-present, Ever Co. LTD.
+### Copyright © 2018-present, Ever Co. LTD
 
 [![Known Vulnerabilities](https://snyk.io/test/github/ever-co/demand-docs/badge.svg?targetFile=website%2Fpackage.json)](https://snyk.io/test/github/ever-co/demand-docs?targetFile=website%2Fpackage.json)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/16495a65fe7140f8aea7e5227ea13150)](https://app.codacy.com/gh/ever-co/ever-demand-docs/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
